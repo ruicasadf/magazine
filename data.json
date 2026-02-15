@@ -1,0 +1,237 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@dekaspri.ru",
+      "password": "$2a$10$p.eZfaS1YXGMingwGCU1gus4zq2GMQnthVy0/0BIj2btjucBfbgh6",
+      "name": "Администратор",
+      "role": "admin",
+      "created_at": "2025-11-12T17:09:09.663Z"
+    },
+    {
+      "id": 2,
+      "email": "inahratov@gmail.com",
+      "password": "$2a$10$oe58tAfvKJ1kHKpYg4h5L.kDXpnXg5inWb/DamxyuXW5FJNush6sq",
+      "name": "Юрий",
+      "phone": "89146743001"
+    },
+    {
+      "id": 3,
+      "email": "urijhornin@gmail.com",
+      "password": "$2a$10$TzPJUHrBgQzO75xcy673yOptZGjpPWcUuFk0fUdm8ffy1mu9DvzJ6",
+      "name": "Юра",
+      "phone": "89146743001"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Удочки",
+      "slug": "udochki",
+      "created_at": "2025-11-12T17:09:09.663Z"
+    },
+    {
+      "id": 2,
+      "name": "Катушки",
+      "slug": "katushki",
+      "created_at": "2025-11-12T17:09:09.663Z"
+    },
+    {
+      "id": 3,
+      "name": "Лески",
+      "slug": "leski",
+      "created_at": "2025-11-12T17:09:09.663Z"
+    },
+    {
+      "id": 4,
+      "name": "Крючки",
+      "slug": "kryuchki",
+      "created_at": "2025-11-12T17:09:09.663Z"
+    },
+    {
+      "id": 5,
+      "name": "Приманки",
+      "slug": "primanki",
+      "created_at": "2025-11-12T17:09:09.663Z"
+    },
+    {
+      "id": 6,
+      "name": "Одежда",
+      "slug": "odezhda",
+      "created_at": "2025-11-12T17:09:09.663Z"
+    },
+    {
+      "id": 7,
+      "name": "Снаряжение",
+      "slug": "snaryazhenie",
+      "created_at": "2025-11-12T17:09:09.663Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Удочка зимняя \"Мороз\"",
+      "slug": "udochka-zimnyaya-moroz",
+      "description": "Прочная зимняя удочка для подледной рыбалки",
+      "price": 2500,
+      "old_price": 3000,
+      "category_id": 1,
+      "brand": "FishingPro",
+      "images": "/images/product1.jpg",
+      "stock": 15,
+      "is_new": true,
+      "is_sale": true,
+      "created_at": "2025-11-12T17:09:09.663Z"
+    },
+    {
+      "id": 2,
+      "name": "Катушка безынерционная \"Ветер\"",
+      "slug": "katushka-bezynertsionnaya-veter",
+      "description": "Надежная катушка для зимней рыбалки",
+      "price": 1800,
+      "category_id": 2,
+      "brand": "IceFishing",
+      "images": "/images/product2.jpg",
+      "stock": 20,
+      "is_new": true,
+      "is_sale": false,
+      "created_at": "2025-11-12T17:09:09.663Z"
+    },
+    {
+      "id": 3,
+      "name": "Леска морозостойкая 0.2мм",
+      "slug": "leska-morozostoykaya-02mm",
+      "description": "Высококачественная леска для зимней рыбалки",
+      "price": 450,
+      "category_id": 3,
+      "brand": "WinterLine",
+      "images": "/images/product3.jpg",
+      "stock": 50,
+      "is_new": false,
+      "is_sale": false,
+      "created_at": "2025-11-12T17:09:09.663Z"
+    },
+    {
+      "id": 4,
+      "name": "тест",
+      "slug": "ыва",
+      "description": "тест",
+      "price": 1,
+      "old_price": 1,
+      "category_id": 3,
+      "brand": "1",
+      "stock": 100,
+      "is_new": 0,
+      "is_sale": 0
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "total_amount": 1,
+      "payment_method": "card",
+      "delivery_address": "ул. Николая Островского, д. 195",
+      "delivery_city": "Новосибирск",
+      "delivery_postal_code": "630015",
+      "customer_name": "Юрий",
+      "customer_email": "inahratov@gmail.com",
+      "customer_phone": "89146743001",
+      "status": "delivered"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "total_amount": 451,
+      "payment_method": "card",
+      "delivery_address": "werwer",
+      "delivery_city": "werwer",
+      "delivery_postal_code": "werwre",
+      "customer_name": ".hf",
+      "customer_email": "kjhjkhjk@wer",
+      "customer_phone": "werwerwer",
+      "status": "delivered"
+    },
+    {
+      "id": 3,
+      "user_id": 3,
+      "total_amount": 1,
+      "payment_method": "card",
+      "delivery_address": "ул. Николая Островского, д. 195",
+      "delivery_city": "Новосибирск",
+      "delivery_postal_code": "630015",
+      "customer_name": "апрапр",
+      "customer_email": "inahratov@gmail.com",
+      "customer_phone": "89146743001",
+      "status": "processing"
+    },
+    {
+      "id": 4,
+      "user_id": 3,
+      "total_amount": 1,
+      "payment_method": "card",
+      "delivery_address": "ул. Николая Островского, д. 195",
+      "delivery_city": "Новосибирск",
+      "delivery_postal_code": "630015",
+      "customer_name": "sdf",
+      "customer_email": "inahratov@gmail.com",
+      "customer_phone": "89146743001"
+    },
+    {
+      "id": 5,
+      "user_id": 3,
+      "total_amount": 1,
+      "payment_method": "card",
+      "delivery_address": "sdfsdf",
+      "delivery_city": "sdfsdf",
+      "delivery_postal_code": "sdfsdf",
+      "customer_name": "sdfsdf",
+      "customer_email": "urijhornin@gmail.com",
+      "customer_phone": "sdfsdfsdf"
+    }
+  ],
+  "order_items": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "product_id": 4,
+      "quantity": 1,
+      "price": 1
+    },
+    {
+      "id": 2,
+      "order_id": 2,
+      "product_id": 4,
+      "quantity": 1,
+      "price": 1
+    },
+    {
+      "id": 3,
+      "order_id": 2,
+      "product_id": 3,
+      "quantity": 1,
+      "price": 450
+    },
+    {
+      "id": 4,
+      "order_id": 3,
+      "product_id": 4,
+      "quantity": 1,
+      "price": 1
+    },
+    {
+      "id": 5,
+      "order_id": 4,
+      "product_id": 4,
+      "quantity": 1,
+      "price": 1
+    },
+    {
+      "id": 6,
+      "order_id": 5,
+      "product_id": 4,
+      "quantity": 1,
+      "price": 1
+    }
+  ]
+}

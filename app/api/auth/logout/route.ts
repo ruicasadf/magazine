@@ -1,0 +1,12 @@
+import { NextResponse } from 'next/server'
+
+export async function POST() {
+  const response = NextResponse.json({ success: true })
+  // Удаляем оба токена
+  response.cookies.delete('token')
+  response.cookies.delete('refreshToken')
+  return response
+}
+
+
+
